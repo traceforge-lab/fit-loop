@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="314" viewBox="0 0 760 314" role="img" aria-labelledby="t d">
+<title id="t">Printed clearance samples and the value FitLoop applies</title><desc id="d">PETG · flat (run r1): 0.1 mm tight, 0.2 mm good, 0.3 mm loose; PLA · flat (run r2): 0.15 mm tight, 0.25 mm loose, 0.35 mm not printed</desc>
+
+<style>
+  .surface { fill: #ffffff; }
+  .ink { fill: #191919; }
+  .ink2 { fill: #666666; }
+  .grid { stroke: #e7e7e7; }
+  .axis { stroke: #c2c2c2; }
+  .s1 { fill: #257de0; stroke: #257de0; }
+  .s2 { fill: #f47230; stroke: #f47230; }
+  .good { fill: #0aac23; }
+  .bad { fill: #dc3c3d; }
+  .warn { fill: #fbb315; }
+  .muted { fill: #c2c2c2; }
+  .cell { fill: #f4f4f4; }
+  .ring { stroke: #ffffff; }
+  .on-fill { fill: #ffffff; }
+  .on-warn { fill: #0b0b0b; }
+  text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    .surface { fill: #191919; }
+    .ink { fill: #efefef; }
+    .ink2 { fill: #9c9c9c; }
+    .grid { stroke: #303030; }
+    .axis { stroke: #474747; }
+    .s1 { fill: #338ced; stroke: #338ced; }
+    .s2 { fill: #e76624; stroke: #e76624; }
+    .muted { fill: #474747; }
+    .cell { fill: #262626; }
+    .ring { stroke: #191919; }
+  }
+</style>
+<rect class="surface" width="760" height="314" rx="8"/>
+<text x="24.0" y="34.0" class="ink" font-size="17" text-anchor="start" font-weight="600">Printed clearance samples and the value FitLoop applies</text>
+<text x="24.0" y="56.0" class="ink2" font-size="13" text-anchor="start" font-weight="400">Three small samples per material instead of full reprints of the lid. Results stay with their print conditions.</text>
+<line class="grid" x1="200.0" x2="200.0" y1="76" y2="252"/>
+<text x="200.0" y="270.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">0.05 mm</text>
+<line class="grid" x1="348.6" x2="348.6" y1="76" y2="252"/>
+<text x="348.6" y="270.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">0.15 mm</text>
+<line class="grid" x1="497.1" x2="497.1" y1="76" y2="252"/>
+<text x="497.1" y="270.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">0.25 mm</text>
+<line class="grid" x1="645.7" x2="645.7" y1="76" y2="252"/>
+<text x="645.7" y="270.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">0.35 mm</text>
+<text x="186.0" y="104.0" class="ink" font-size="13" text-anchor="end" font-weight="400">PETG · flat (run r1)</text>
+<line class="axis" x1="200" x2="720" y1="100" y2="100"/>
+<circle class="bad" cx="274.3" cy="100" r="8"/>
+<text x="274.3" y="86.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">tight</text>
+<circle class="good" cx="422.9" cy="100" r="8"/>
+<text x="422.9" y="86.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">good</text>
+<circle class="warn" cx="571.4" cy="100" r="8"/>
+<text x="571.4" y="86.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">loose</text>
+<text x="186.0" y="192.0" class="ink" font-size="13" text-anchor="end" font-weight="400">PLA · flat (run r2)</text>
+<line class="axis" x1="200" x2="720" y1="188" y2="188"/>
+<circle class="bad" cx="348.6" cy="188" r="8"/>
+<text x="348.6" y="174.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">tight</text>
+<circle class="warn" cx="497.1" cy="188" r="8"/>
+<text x="497.1" y="174.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">loose</text>
+<circle class="muted" cx="645.7" cy="188" r="8"/>
+<text x="645.7" y="174.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">not printed</text>
+<path class="s1" d="M422.9,112 l-7,12 h14 z"/>
+<text x="422.9" y="138.0" class="ink" font-size="11" text-anchor="middle" font-weight="600">apply 0.2 mm (tested)</text>
+<path class="s1" d="M422.9,200 l-7,12 h14 z"/>
+<text x="422.9" y="226.0" class="ink" font-size="11" text-anchor="middle" font-weight="600">apply 0.2 mm (interpolated)</text>
+<text x="24.0" y="300.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">PLA had no sample that fit, so FitLoop interpolates between tight and loose and asks for one confirmation print.</text>
+</svg>

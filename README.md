@@ -7,6 +7,31 @@ The project has two parts that share one ledger file:
 - `fusion/FitLoop`: the Fusion add-in (Windows and macOS) with *Export fit samples* and *Apply fit*.
 - `fit-loop`: a dependency-free command line tool, used by the Claude Code plugin, that plans runs, records results, and recommends a value. It also works with any CAD tool that exports from a parameter.
 
+## Results on the example
+
+![Clearance samples on a shared axis: PETG fits at 0.20 mm; PLA is tight at 0.15 and loose at 0.25, so FitLoop interpolates 0.20 and asks for one confirmation print](docs/fit-samples.svg)
+
+Each run prints three small samples of the contact zone instead of the whole lid. FitLoop keeps the results with the printer, material, and orientation they came from, so PLA and PETG never share a value by accident.
+
+| Run | Samples (mm) | Recommendation |
+| --- | --- | --- |
+| r1 · PETG · flat | 0.10 tight · 0.20 good · 0.30 loose | 0.20 mm, tested |
+| r2 · PLA · flat | 0.15 tight · 0.25 loose · 0.35 not printed | 0.20 mm, interpolated: print once to confirm |
+
+## How it works
+
+```mermaid
+flowchart LR
+    P[User parameter<br/>lid_clearance] --> X[Export fit samples<br/>set value → export 3MF → next]
+    X --> R[Restore the original value]
+    X --> L[(fitloop-ledger.json<br/>values, files, conditions)]
+    L --> Pr[Print the samples]
+    Pr --> M[Mark tight / good / loose<br/>in Fusion or with fit-loop record]
+    M --> Rec[recommend:<br/>median of good, or midpoint]
+    Rec --> Q{Confirm in Fusion?}
+    Q -- yes --> A[Write value to the parameter<br/>record it in the ledger]
+```
+
 ## Install
 
 The add-in: copy or link `fusion/FitLoop` into the Fusion add-ins folder (`%appdata%\Autodesk\Autodesk Fusion 360\API\AddIns` on Windows, `~/Library/Application Support/Autodesk/Autodesk Fusion 360/API/AddIns` on macOS), then start it from **Utilities › Add-ins › Scripts and Add-ins**. The two commands appear under **Utilities › Add-ins**.
@@ -66,6 +91,6 @@ The core and its command line are tested in CI. The add-in is tested against a s
 
 ## Contribute
 
-Run `python -m unittest discover -s tests -v`. Use `claude plugin validate .` to check the marketplace metadata.
+`python docs/make_charts.py` reruns the example and rebuilds the figure in `docs/`. Run `python -m unittest discover -s tests -v`. Use `claude plugin validate .` to check the marketplace metadata.
 
 MIT licensed.
