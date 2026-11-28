@@ -1,0 +1,9 @@
+{
+  "name": "fit-loop",
+  "version": "0.1.0",
+  "description": "Close the loop between a printed fit test and the editable clearance parameter in your Fusion 360 model.",
+  "author": {"name": "TraceForge Lab"},
+  "repository": "https://github.com/traceforge-lab/fit-loop",
+  "license": "MIT",
+  "keywords": ["fusion-360", "3d-printing", "tolerance", "clearance", "cad"]
+}

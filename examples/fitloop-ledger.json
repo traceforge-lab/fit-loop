@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "part": "sliding-lid",
+  "parameter": "lid_clearance",
+  "unit": "mm",
+  "runs": [
+    {
+      "id": "r1",
+      "created": "2026-11-28T14:34:19+00:00",
+      "original_value": 0.15,
+      "printer": "Prusa MK4",
+      "material": "PETG",
+      "nozzle": "0.4",
+      "layer_height": "0.2",
+      "orientation": "flat",
+      "samples": [
+        {
+          "value": 0.1,
+          "file": "sliding-lid-lid_clearance-0.10mm.3mf",
+          "result": "tight",
+          "recorded": "2026-11-28T14:34:19+00:00"
+        },
+        {
+          "value": 0.2,
+          "file": "sliding-lid-lid_clearance-0.20mm.3mf",
+          "result": "good",
+          "recorded": "2026-11-28T14:34:19+00:00"
+        },
+        {
+          "value": 0.3,
+          "file": "sliding-lid-lid_clearance-0.30mm.3mf",
+          "result": "loose",
+          "recorded": "2026-11-28T14:34:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "created": "2026-11-28T14:34:19+00:00",
+      "original_value": 0.2,
+      "printer": "Prusa MK4",
+      "material": "PLA",
+      "orientation": "flat",
+      "samples": [
+        {
+          "value": 0.15,
+          "file": "sliding-lid-lid_clearance-0.15mm.3mf",
+          "result": "tight",
+          "recorded": "2026-11-28T14:34:19+00:00"
+        },
+        {
+          "value": 0.25,
+          "file": "sliding-lid-lid_clearance-0.25mm.3mf",
+          "result": "loose",
+          "recorded": "2026-11-28T14:34:19+00:00",
+          "note": "rattles slightly"
+        },
+        {
+          "value": 0.35,
+          "file": "sliding-lid-lid_clearance-0.35mm.3mf",
+          "result": null
+        }
+      ]
+    }
+  ],
+  "applied": []
+}

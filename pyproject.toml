@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traceforge-fit-loop"
+version = "0.1.0"
+description = "Close the loop between a printed fit test and the editable clearance parameter in your Fusion 360 model."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/traceforge-lab/fit-loop"
+
+[project.scripts]
+fit-loop = "fit_loop:main"
+
+[tool.setuptools]
+package-dir = {"" = "fusion/FitLoop"}
+py-modules = ["fit_loop"]

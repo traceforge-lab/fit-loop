@@ -1,0 +1,11 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "8c1b6f3e-5d0a-4c55-9a8e-2f6f0f1f7a10",
+  "author": "TraceForge Lab",
+  "description": {"": "Export clearance samples as 3MF and apply the value that fit to the model parameter."},
+  "version": "0.1.0",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

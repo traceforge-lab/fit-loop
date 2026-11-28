@@ -1,0 +1,13 @@
+{
+  "name": "traceforge-fit-loop",
+  "owner": {
+    "name": "TraceForge Lab"
+  },
+  "description": "Close the loop between a printed fit test and the editable clearance parameter in your Fusion 360 model.",
+  "plugins": [
+    {
+      "name": "fit-loop",
+      "source": "./plugins/fit-loop"
+    }
+  ]
+}
