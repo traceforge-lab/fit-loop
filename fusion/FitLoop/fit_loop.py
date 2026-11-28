@@ -166,7 +166,18 @@ def mark_applied(ledger, value, previous, run_id=None):
     return entry
 
 
+def utf8_stdout():
+    """JSON output keeps non-ASCII text; make sure a Windows console can print it."""
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure") and (stream.encoding or "").lower() != "utf-8":
+            try:
+                stream.reconfigure(encoding="utf-8")
+            except (ValueError, OSError):
+                pass
+
+
 def main(argv=None):
+    utf8_stdout()
     parser = argparse.ArgumentParser(prog="fit-loop", description="Track printed fit tests and recommend a clearance.")
     commands = parser.add_subparsers(dest="command", required=True)
 
